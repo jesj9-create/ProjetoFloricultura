@@ -1,0 +1,13 @@
+SISTEMA DE FLORICULTURA - LOGINS 
+
+FUNCIONÁRIO
+
+ANNE HELLOYSA
+email: anne@gmail.com
+senha: 1234
+
+CLIENTE
+
+EDUARDA
+email: duda@gmail.com
+senha: 1234
